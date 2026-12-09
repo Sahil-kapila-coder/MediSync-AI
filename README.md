@@ -95,3 +95,13 @@ To develop a unified healthcare management platform that simplifies healthcare a
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+## 📸 Project Screenshots
+
+### 1. Dashboard
+![MediSync AI Dashboard](screenshots/dashboard.png)
+
+### 2. Patient Management
+![Patient Management](screenshots/patients.png)
+
+### 3. Appointment Management
+![Appointment Management](screenshots/appointments.png)
