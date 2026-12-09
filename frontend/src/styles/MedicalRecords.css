@@ -1,0 +1,255 @@
+.medical-records-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 40px;
+  color: #1d2939;
+}
+
+/* HEADER */
+
+.records-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.records-subtitle {
+  color: #0b5ed7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.records-header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.records-header p {
+  color: #667085;
+  font-size: 14px;
+}
+
+.add-record-button {
+  border: none;
+  background: #0b5ed7;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-record-button:hover {
+  background: #084298;
+}
+
+/* ADD RECORD FORM */
+
+.add-record-card {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.add-record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.add-record-header h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.add-record-header p {
+  color: #667085;
+  font-size: 14px;
+}
+
+.close-record-button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #f2f4f7;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.close-record-button:hover {
+  background: #eaecf0;
+}
+
+.add-record-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.record-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.record-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.record-form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #344054;
+  margin-bottom: 8px;
+}
+
+.record-form-group input,
+.record-form-group textarea {
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+.record-form-group input {
+  height: 48px;
+}
+
+.record-form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.record-form-group input:focus,
+.record-form-group textarea:focus {
+  border-color: #0b5ed7;
+}
+
+.record-form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancel-record-button,
+.save-record-button {
+  height: 46px;
+  padding: 0 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-record-button {
+  background: white;
+  border: 1px solid #d0d5dd;
+  color: #344054;
+}
+
+.save-record-button {
+  border: none;
+  background: #0b5ed7;
+  color: white;
+}
+
+.save-record-button:hover {
+  background: #084298;
+}
+
+/* RECORDS LIST */
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.record-card {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  gap: 20px;
+  transition: 0.2s;
+}
+
+.record-card:hover {
+  transform: translateY(-2px);
+}
+
+.record-date {
+  min-width: 145px;
+  color: #0b5ed7;
+  font-size: 14px;
+  font-weight: 600;
+  padding-top: 3px;
+}
+
+.record-content {
+  flex: 1;
+}
+
+.record-content h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.doctor-name {
+  color: #475467;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.record-notes {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .medical-records-page {
+    padding: 20px;
+  }
+
+  .records-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .add-record-form {
+    grid-template-columns: 1fr;
+  }
+
+  .record-form-group.full-width {
+    grid-column: auto;
+  }
+
+  .record-form-actions {
+    grid-column: auto;
+    flex-direction: column-reverse;
+  }
+
+  .cancel-record-button,
+  .save-record-button {
+    width: 100%;
+  }
+
+  .record-card {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,375 @@
+.patients-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 40px;
+  color: #1d2939;
+}
+
+/* HEADER */
+
+.patients-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.page-subtitle {
+  color: #0b5ed7;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.patients-header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.page-description {
+  color: #667085;
+  font-size: 14px;
+}
+
+.add-patient-button {
+  border: none;
+  background: #0b5ed7;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-patient-button:hover {
+  background: #084298;
+}
+
+/* TOOLBAR */
+
+.patients-toolbar {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.patients-toolbar input {
+  width: 320px;
+  height: 45px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  padding: 0 14px;
+  outline: none;
+  font-size: 14px;
+}
+
+.patients-toolbar input:focus {
+  border-color: #0b5ed7;
+}
+
+.patients-toolbar p {
+  color: #667085;
+  font-size: 14px;
+}
+
+/* TABLE */
+
+.patients-table-card {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f9fafb;
+}
+
+th {
+  text-align: left;
+  padding: 16px;
+  color: #475467;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid #eaecf0;
+}
+
+td {
+  padding: 16px;
+  color: #475467;
+  font-size: 14px;
+  border-bottom: 1px solid #eaecf0;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: #fcfcfd;
+}
+
+.patient-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1d2939;
+}
+
+.patient-list-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e8f1ff;
+  color: #0b5ed7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+/* STATUS */
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.active {
+  background: #ecfdf3;
+  color: #027a48;
+}
+
+.status.inactive {
+  background: #fef3f2;
+  color: #d92d20;
+}
+
+/* BUTTONS */
+
+.view-button {
+  border: none;
+  background: transparent;
+  color: #0b5ed7;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.back-dashboard-button {
+  margin-top: 25px;
+  border: none;
+  background: white;
+  border: 1px solid #d0d5dd;
+  color: #344054;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.back-dashboard-button:hover {
+  background: #f9fafb;
+}
+
+.no-data {
+  text-align: center;
+  padding: 30px;
+  color: #667085;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .patients-page {
+    padding: 20px;
+  }
+
+  .patients-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .patients-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .patients-toolbar input {
+    width: 100%;
+  }
+}/* ADD PATIENT FORM */
+
+.add-patient-card {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.add-patient-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.add-patient-header h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+  color: #1d2939;
+}
+
+.add-patient-header p {
+  font-size: 14px;
+  color: #667085;
+}
+
+.close-form-button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #f2f4f7;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.close-form-button:hover {
+  background: #eaecf0;
+}
+
+/* FORM GRID */
+
+.add-patient-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #344054;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+  height: 48px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #0b5ed7;
+}
+
+/* FORM BUTTONS */
+
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 5px;
+}
+
+.cancel-button,
+.save-patient-button {
+  height: 46px;
+  padding: 0 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-button {
+  background: white;
+  border: 1px solid #d0d5dd;
+  color: #344054;
+}
+
+.cancel-button:hover {
+  background: #f9fafb;
+}
+
+.save-patient-button {
+  border: none;
+  background: #0b5ed7;
+  color: white;
+}
+
+.save-patient-button:hover {
+  background: #084298;
+}
+
+/* RESPONSIVE ADD PATIENT FORM */
+
+@media (max-width: 700px) {
+  .add-patient-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .cancel-button,
+  .save-patient-button {
+    width: 100%;
+  }
+}.patients-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.switch-appointments-button {
+  border: 1px solid #0b5ed7;
+  background: white;
+  color: #0b5ed7;
+  padding: 13px 20px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.switch-appointments-button:hover {
+  background: #eef4ff;
+}.patients-header-actions {
+  flex-wrap: wrap;
+}

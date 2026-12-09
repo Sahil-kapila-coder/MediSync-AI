@@ -1,0 +1,385 @@
+* {
+  box-sizing: border-box;
+}
+
+.all-records-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 35px;
+  color: #1d2939;
+}
+
+/* HEADER */
+
+.all-records-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.all-records-subtitle {
+  color: #0b5ed7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin: 0 0 8px;
+}
+
+.all-records-header h1 {
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+.all-records-description {
+  color: #667085;
+  margin: 0;
+  font-size: 14px;
+}
+
+.records-header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.records-refresh-button,
+.back-dashboard-button {
+  border: none;
+  padding: 12px 17px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.records-refresh-button {
+  background: white;
+  border: 1px solid #d0d5dd;
+  color: #344054;
+}
+
+.back-dashboard-button {
+  background: #0b5ed7;
+  color: white;
+}
+
+.back-dashboard-button:hover {
+  background: #084298;
+}
+
+/* STATS */
+
+.records-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.records-stat-card {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: 0.25s;
+}
+
+.records-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(16, 24, 40, 0.08);
+}
+
+.records-stat-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+}
+
+.total-records-icon {
+  background: #e8f1ff;
+}
+
+.patients-records-icon {
+  background: #ecfdf3;
+}
+
+.doctors-records-icon {
+  background: #f4ebff;
+}
+
+.records-stat-card p {
+  margin: 0 0 5px;
+  color: #667085;
+  font-size: 13px;
+}
+
+.records-stat-card h2 {
+  margin: 0 0 5px;
+  font-size: 28px;
+}
+
+.records-stat-card span {
+  color: #667085;
+  font-size: 11px;
+}
+
+/* TOOLBAR */
+
+.records-toolbar {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 15px;
+  padding: 16px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.records-search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid #d0d5dd;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: #f9fafb;
+}
+
+.records-search-box input {
+  width: 100%;
+  height: 45px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.records-result-count {
+  color: #667085;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* TABLE */
+
+.all-records-container {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.records-table-wrapper {
+  overflow-x: auto;
+}
+
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+.records-table th {
+  text-align: left;
+  padding: 16px;
+  background: #f9fafb;
+  color: #475467;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #eaecf0;
+}
+
+.records-table td {
+  padding: 17px 16px;
+  border-bottom: 1px solid #eaecf0;
+  font-size: 13px;
+  color: #344054;
+}
+
+.records-table tr:last-child td {
+  border-bottom: none;
+}
+
+.records-table tbody tr:hover {
+  background: #f8faff;
+}
+
+.patient-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.record-patient-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e8f1ff;
+  color: #0b5ed7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.patient-cell strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.patient-cell span {
+  color: #98a2b3;
+  font-size: 11px;
+}
+
+.diagnosis-badge {
+  background: #f4ebff;
+  color: #6941c6;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.notes-cell {
+  max-width: 250px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.view-record-button {
+  border: none;
+  background: #e8f1ff;
+  color: #0b5ed7;
+  padding: 9px 13px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.view-record-button:hover {
+  background: #0b5ed7;
+  color: white;
+}
+
+/* EMPTY STATE */
+
+.records-empty-state {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.empty-record-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.records-empty-state h2 {
+  margin: 0 0 8px;
+  font-size: 21px;
+}
+
+.records-empty-state p {
+  margin: 0;
+  color: #667085;
+  font-size: 14px;
+}
+
+/* DARK THEME */
+
+body.dark-theme .all-records-page {
+  background: #111827;
+  color: #f9fafb;
+}
+
+body.dark-theme .all-records-description,
+body.dark-theme .records-result-count,
+body.dark-theme .records-empty-state p,
+body.dark-theme .records-stat-card p,
+body.dark-theme .records-stat-card span,
+body.dark-theme .patient-cell span {
+  color: #9ca3af;
+}
+
+body.dark-theme .records-stat-card,
+body.dark-theme .records-toolbar,
+body.dark-theme .all-records-container {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+body.dark-theme .records-refresh-button {
+  background: #1f2937;
+  border-color: #374151;
+  color: white;
+}
+
+body.dark-theme .records-search-box {
+  background: #111827;
+  border-color: #374151;
+}
+
+body.dark-theme .records-search-box input {
+  color: white;
+}
+
+body.dark-theme .records-table th {
+  background: #111827;
+  color: #9ca3af;
+  border-color: #374151;
+}
+
+body.dark-theme .records-table td {
+  color: #e5e7eb;
+  border-color: #374151;
+}
+
+body.dark-theme .records-table tbody tr:hover {
+  background: #263244;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .records-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .all-records-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .all-records-page {
+    padding: 20px 15px;
+  }
+
+  .records-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .records-header-actions {
+    width: 100%;
+  }
+
+  .records-header-actions button {
+    flex: 1;
+  }
+}

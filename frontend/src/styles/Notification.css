@@ -1,0 +1,432 @@
+/* ================================
+   NOTIFICATIONS PAGE
+================================ */
+
+.notifications-page {
+  min-height: 100vh;
+  background: #f6f8fc;
+  display: flex;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+/* ================================
+   MAIN CONTENT
+================================ */
+
+.notifications-main {
+  flex: 1;
+  padding: 35px 45px;
+  margin-left: 250px;
+}
+
+/* ================================
+   HEADER
+================================ */
+
+.notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.notifications-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.notifications-header p {
+  margin: 7px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ================================
+   HEADER ACTIONS
+================================ */
+
+.notification-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mark-all-button,
+.clear-all-button {
+  border: none;
+  padding: 11px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.mark-all-button {
+  background: #e8efff;
+  color: #2563eb;
+}
+
+.mark-all-button:hover {
+  background: #dbe7ff;
+  transform: translateY(-1px);
+}
+
+.clear-all-button {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.clear-all-button:hover {
+  background: #fecaca;
+  transform: translateY(-1px);
+}
+
+/* ================================
+   NOTIFICATION CONTAINER
+================================ */
+
+.notifications-container {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 10px;
+  box-shadow: 0 8px 30px rgba(31, 41, 55, 0.08);
+}
+
+/* ================================
+   NOTIFICATION ITEM
+================================ */
+
+.notification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 14px;
+  border-bottom: 1px solid #eef0f4;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+.notification-item:last-child {
+  border-bottom: none;
+}
+
+.notification-item:hover {
+  background: #f8faff;
+  transform: translateX(3px);
+}
+
+/* ================================
+   UNREAD NOTIFICATION
+================================ */
+
+.notification-item.unread {
+  background: #f0f6ff;
+}
+
+.notification-item.unread::before {
+  content: "";
+  width: 4px;
+  height: 60%;
+  position: absolute;
+  left: 0;
+  top: 20%;
+  border-radius: 0 5px 5px 0;
+  background: #2563eb;
+}
+
+/* ================================
+   NOTIFICATION ICON
+================================ */
+
+.notification-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;
+}
+
+/* Different notification types */
+
+.notification-icon.appointment {
+  background: #e0ecff;
+}
+
+.notification-icon.patient {
+  background: #dcfce7;
+}
+
+.notification-icon.medical {
+  background: #f3e8ff;
+}
+
+.notification-icon.prescription {
+  background: #fff7d6;
+}
+
+.notification-icon.finance {
+  background: #d1fae5;
+}
+
+.notification-icon.ai {
+  background: #ede9fe;
+}
+
+/* ================================
+   NOTIFICATION CONTENT
+================================ */
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 650;
+  color: #1f2937;
+}
+
+.notification-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+.notification-time {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* ================================
+   UNREAD DOT
+================================ */
+
+.unread-dot {
+  width: 10px;
+  height: 10px;
+  min-width: 10px;
+  border-radius: 50%;
+  background: #2563eb;
+  margin-top: 8px;
+}
+
+/* ================================
+   DELETE BUTTON
+================================ */
+
+.delete-notification {
+  border: none;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px 8px;
+  border-radius: 8px;
+  opacity: 0;
+  transition: all 0.25s ease;
+}
+
+.notification-item:hover .delete-notification {
+  opacity: 1;
+}
+
+.delete-notification:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* ================================
+   EMPTY NOTIFICATIONS
+================================ */
+
+.empty-notifications {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.empty-notification-icon {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: #f1f5f9;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.empty-notifications h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  color: #374151;
+}
+
+.empty-notifications p {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ================================
+   NOTIFICATION FILTER
+================================ */
+
+.notification-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.filter-button {
+  border: none;
+  background: #ffffff;
+  color: #6b7280;
+  padding: 9px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  transition: 0.25s ease;
+}
+
+.filter-button:hover {
+  background: #eef4ff;
+  color: #2563eb;
+}
+
+.filter-button.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* ================================
+   DARK THEME
+================================ */
+
+.dark-theme .notifications-page {
+  background: #111827;
+  color: #f9fafb;
+}
+
+.dark-theme .notifications-main {
+  color: #f9fafb;
+}
+
+.dark-theme .notifications-header h1 {
+  color: #f9fafb;
+}
+
+.dark-theme .notifications-header p {
+  color: #9ca3af;
+}
+
+.dark-theme .notifications-container {
+  background: #1f2937;
+  box-shadow: none;
+}
+
+.dark-theme .notification-item {
+  border-color: #374151;
+}
+
+.dark-theme .notification-item:hover {
+  background: #263244;
+}
+
+.dark-theme .notification-item.unread {
+  background: #1d2d45;
+}
+
+.dark-theme .notification-content h3 {
+  color: #f3f4f6;
+}
+
+.dark-theme .notification-content p {
+  color: #9ca3af;
+}
+
+.dark-theme .filter-button {
+  background: #1f2937;
+  color: #9ca3af;
+}
+
+.dark-theme .filter-button:hover {
+  background: #263244;
+}
+
+.dark-theme .empty-notification-icon {
+  background: #263244;
+}
+
+.dark-theme .empty-notifications h2 {
+  color: #f3f4f6;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1000px) {
+  .notifications-main {
+    margin-left: 0;
+    padding: 25px;
+  }
+}
+
+@media (max-width: 700px) {
+  .notifications-main {
+    padding: 20px 15px;
+  }
+
+  .notifications-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .notification-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .notification-item {
+    padding: 16px 12px;
+    gap: 12px;
+  }
+
+  .delete-notification {
+    opacity: 1;
+  }
+
+  .notification-filter {
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+
+  .notifications-header h1 {
+    font-size: 24px;
+  }
+}

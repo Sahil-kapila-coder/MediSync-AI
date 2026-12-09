@@ -1,0 +1,157 @@
+.register-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.register-container {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* LEFT SIDE */
+
+.register-info {
+  width: 50%;
+  min-height: 100vh;
+  padding: 50px 70px;
+  color: white;
+  background: linear-gradient(135deg, #0b5ed7, #063b85);
+  display: flex;
+  flex-direction: column;
+}
+
+.register-hero {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.register-hero h2 {
+  font-size: 52px;
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.register-hero p {
+  max-width: 520px;
+  font-size: 17px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+/* RIGHT SIDE */
+
+.register-form-section {
+  width: 50%;
+  min-height: 100vh;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.register-form-box {
+  width: 100%;
+  max-width: 430px;
+}
+
+.register-form-box .form-header h2 {
+  font-size: 34px;
+  color: #1d2939;
+  margin-bottom: 10px;
+}
+
+.register-form-box .form-header p {
+  color: #667085;
+  margin-bottom: 25px;
+}
+
+.register-form-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form-box form > label {
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.register-form-box input,
+.register-form-box select {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  outline: none;
+  background: white;
+}
+
+.register-form-box input:focus,
+.register-form-box select:focus {
+  border-color: #0b5ed7;
+}
+
+.register-button {
+  height: 52px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 10px;
+  background: #0b5ed7;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-button:hover {
+  background: #084298;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 20px;
+  color: #667085;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: #0b5ed7;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .register-info {
+    display: none;
+  }
+
+  .register-form-section {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .register-form-box .form-header h2 {
+    font-size: 28px;
+  }
+}.error-message {
+  color: #d92d20;
+  font-size: 14px;
+  margin-top: -5px;
+  margin-bottom: 12px;
+}
+
+.success-message {
+  color: #027a48;
+  font-size: 14px;
+  margin-top: -5px;
+  margin-bottom: 12px;
+}
